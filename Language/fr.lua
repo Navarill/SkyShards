@@ -9,6 +9,8 @@ SafeAddString(SKYS_MOREINFO5,					"Antre de groupe", 1)
 
 --settings menu header
 SafeAddString(SKYS_TITLE,						"SkyShards", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE,				"Paramètres communs au compte", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE_DESC,		"Lorsque cette option est activée, les paramètres seront les mêmes pour TOUS les personnages.", 1)
 
 --appearance
 SafeAddString(SKYS_PIN_TEXTURE,				"Apparence des Éclats Célestes", 1)

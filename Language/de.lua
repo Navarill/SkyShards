@@ -17,6 +17,8 @@ SafeAddString(SKYS_MOREINFO5,             "Gruppenverlies", 1)
 
 --settings menu header
 SafeAddString(SKYS_TITLE,                 "Himmelsscherben", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE,          "Accountweite Einstellungen", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE_DESC,     "Wenn eingeschaltet, gelten die Einstellungen für alle Charaktere.", 1)
 
 --appearance
 SafeAddString(SKYS_PIN_TEXTURE,           "Icon für die Kartenmarkierung", 1)

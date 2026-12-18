@@ -395,7 +395,14 @@ local function OnLoad(eventCode, addOnName)
   if addOnName == "SkyShards" then
     EVENT_MANAGER:UnregisterForEvent(SkyShards.name, EVENT_ADD_ON_LOADED)
 
-    SkyShards.db = ZO_SavedVars:NewCharacterIdSettings("SkyS_SavedVariables", 4, nil, SkyShards.defaults)
+    SkyShards.accountDb = ZO_SavedVars:NewAccountWide("SkyS_SavedVariables", 4, nil, SkyShards.defaults)
+
+    if SkyShards.accountDb.accountWide then
+      SkyShards.db = SkyShards.accountDb
+    else
+      SkyShards.db = ZO_SavedVars:NewCharacterIdSettings("SkyS_SavedVariables", 4, nil, SkyShards.defaults)
+    end
+    
     SkyShards.mainworldColor = ZO_ColorDef:New(SkyShards.db.mainworldSkyshards)
 
     --get pin layout from saved variables

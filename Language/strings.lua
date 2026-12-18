@@ -12,6 +12,8 @@ local strings = {
 
 	--settings menu header
 	SKYS_TITLE						= "SkyShards",
+	SKYS_ACCOUNT_WIDE				= "Account-Wide Settings",
+	SKYS_ACCOUNT_WIDE_DESC			= "Use the same settings across all characters on this account.",
 
 	--appearance
 	SKYS_PIN_TEXTURE				= "Select map pin icons",

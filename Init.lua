@@ -12,7 +12,7 @@
 -------------------------------------------------------------------------------
 -- This addon includes contributions licensed under the following terms:
 --
--- MIT License (Garkin, 2014–2015):
+-- MIT License (Garkin, 2014ï¿½2015):
 --   Permission is hereby granted, free of charge, to any person obtaining a copy
 --   of this software and associated documentation files (the "Software"), to deal
 --   in the Software without restriction, including without limitation the rights
@@ -20,12 +20,12 @@
 --   copies of the Software, and to permit persons to whom the Software is
 --   furnished to do so, subject to the conditions in the LICENSE file.
 --
--- Creative Commons BY-NC-SA 4.0 (Ayantir, AssemblerManiac, 2015–2020):
+-- Creative Commons BY-NC-SA 4.0 (Ayantir, AssemblerManiac, 2015ï¿½2020):
 --   You are free to share and adapt the material with attribution, but not for
 --   commercial purposes. Derivatives must be licensed under the same terms.
 --   Full terms at: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 --
--- BSD 3-Clause License (Sharlikran, 2020–present):
+-- BSD 3-Clause License (Sharlikran, 2020ï¿½present):
 --   Redistribution and use in source and binary forms, with or without
 --   modification, are permitted under the conditions detailed in the LICENSE file.
 --
@@ -65,6 +65,7 @@ SkyShards.PINS_COLLECTED = "SkySMapPin_collected"
 SkyShards.PINS_COMPASS = "SkySCompassPin_unknown"
 
 local defaults = {
+  accountWide = false,
   compassMaxDistance = 0.05,
   skillPanelDisplay = 2, -- SKYSHARDS_SKILLPANEL_FORMAT_DETAILED
   pinTexture = {
@@ -75,9 +76,9 @@ local defaults = {
   filters = {
     ["SkySCompassPin_unknown"] = true,
     ["SkySMapPin_unknown"] = true,
-    ["SkySMapPin_collected"] = true,
+    ["SkySMapPin_collected"] = false,
   },
-  mainworldSkyshards = ZO_SELECTED_TEXT:ToHex(),
+  mainworldSkyshards = "00FF00",
   immersiveMode = 1,
 }
 SkyShards.defaults = defaults

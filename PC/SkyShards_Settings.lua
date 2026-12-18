@@ -12,7 +12,7 @@
 -------------------------------------------------------------------------------
 -- This addon includes contributions licensed under the following terms:
 --
--- MIT License (Garkin, 2014–2015):
+-- MIT License (Garkin, 2014ï¿½2015):
 --   Permission is hereby granted, free of charge, to any person obtaining a copy
 --   of this software and associated documentation files (the "Software"), to deal
 --   in the Software without restriction, including without limitation the rights
@@ -20,7 +20,7 @@
 --   copies of the Software, and to permit persons to whom the Software is
 --   furnished to do so, subject to the conditions in the LICENSE file.
 --
--- Creative Commons BY-NC-SA 4.0 (Ayantir, AssemblerManiac, Sharlikran, 2015–present):
+-- Creative Commons BY-NC-SA 4.0 (Ayantir, AssemblerManiac, Sharlikran, 2015ï¿½present):
 --   You are free to share and adapt the material with attribution, but not for
 --   commercial purposes. Derivatives must be licensed under the same terms.
 --   Full terms at: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
@@ -126,6 +126,17 @@ local skillPanelChoicesValues = {
   CALLBACK_MANAGER:RegisterCallback("LAM-PanelControlsCreated", CreateIcons)
 
   local optionsTable = {
+    {
+      type = "checkbox",
+      name = GetString(SKYS_ACCOUNT_WIDE),
+      tooltip = GetString(SKYS_ACCOUNT_WIDE_DESC),
+      getFunc = function() return SkyShards.accountDb.accountWide end,
+      setFunc = function(state)
+        SkyShards.accountDb.accountWide = state
+      end,
+      default = SkyShards.defaults.accountWide,
+      requiresReload = true,
+    },
     {
       type = "dropdown",
       name = GetString(SKYS_PIN_TEXTURE),
@@ -249,7 +260,7 @@ local skillPanelChoicesValues = {
         LMP:RefreshPins()
         COMPASS_PINS:RefreshPins(SkyShards.PINS_COMPASS)
       end,
-      default = ZO_SELECTED_TEXT,
+      default = ZO_ColorDef:New(SkyShards.defaults.mainworldSkyshards),
     },
     {
       type = "dropdown",

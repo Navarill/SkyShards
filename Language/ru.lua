@@ -12,6 +12,8 @@ SafeAddString(SKYS_MOREINFO4,             "Пещера", 1)
 
 --settings menu header
 --SafeAddString(SKYS_TITLE,					"SkyShards", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE,          "Настройки на аккаунт", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE_DESC,     "Если включено, текущие настройки будут применены ко всем персонажам на аккаунте.", 1)
 
 --appearance
 SafeAddString(SKYS_PIN_TEXTURE,           "Вид иконок", 1)

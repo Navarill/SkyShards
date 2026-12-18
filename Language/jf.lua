@@ -11,6 +11,8 @@ SafeAddString(SKYS_SET_WAYPOINT, "设置天空碎片路径点", 1)
 
 --settings menu header
 SafeAddString(SKYS_TITLE, "SkyShards 天空碎片", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE, "使用账户设置", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE_DESC, "如打开，则所有角色的设置都是相同的。", 1)
 
 --appearance
 SafeAddString(SKYS_PIN_TEXTURE, "选择地图标记图标", 1)

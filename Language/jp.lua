@@ -17,6 +17,8 @@ SafeAddString(SKYS_MOREINFO4,             "地下", 1)
 
 --settings menu header
 SafeAddString(SKYS_TITLE,                 "SkyShards", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE,          "アカウント共通の設定を使用する", 1)
+SafeAddString(SKYS_ACCOUNT_WIDE_DESC,     "オンにすると全てのキャラクターで同じ設定になります。", 1)
 
 --appearance
 SafeAddString(SKYS_PIN_TEXTURE,           "マップピンアイコンを選択", 1)
